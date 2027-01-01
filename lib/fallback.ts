@@ -2,11 +2,11 @@ export const fallback = {
   settings: {
     availableBadge: 'AVAILABLE FOR NEW CAMPAIGNS',
     name: 'Tauqeer Syed',
-    title: 'Meta / Facebook Ads Specialist',
-    bio: 'I set up, run and manage Facebook Pages and Meta ad campaigns end to end — Business Manager, creative, targeting.',
+    title: 'Meta Ads & AI Automation Specialist',
+    bio: 'I manage Facebook Pages and Meta ad campaigns end to end, and build practical automations with Make.com, Zapier, and n8n to connect tools and streamline repetitive workflows.',
     contactPrompt: 'Have a campaign that needs to perform?',
     contactUrl: 'https://facebook.com/syed.tauqeer.98',
-    footerText: 'TAUQEER SYED — META ADS SPECIALIST',
+    footerText: 'TAUQEER SYED — META ADS & AI AUTOMATION SPECIALIST',
   },
   stats: [
     { label: 'PAGES MANAGED', value: '2', highlighted: false },

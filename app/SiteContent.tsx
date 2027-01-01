@@ -163,6 +163,21 @@ export default function SiteContent({ initialData, liveEnabled }: SiteContentPro
         </div>
       </section>
 
+      <section className="section reveal">
+        <div className="section-label">AI AUTOMATION</div>
+        <h2 className="section-title">Smarter workflows with Make.com, Zapier &amp; n8n</h2>
+        <p className="card-desc">
+          Connect the tools you already use and automate repetitive workflows with practical AI-powered integrations.
+        </p>
+        <div className="capability-grid">
+          {['Make.com workflow automation', 'Zapier app integrations', 'n8n workflow automation', 'AI-powered process automation'].map((capability, index) => (
+            <div className="capability-item reveal" key={capability} style={{ transitionDelay: `${index * 90}ms` }}>
+              {capability}
+            </div>
+          ))}
+        </div>
+      </section>
+
       <div className="cta reveal">
         <p>{settings.contactPrompt}</p>
         <a href={settings.contactUrl} target="_blank" rel="noreferrer">
