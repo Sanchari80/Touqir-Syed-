@@ -16,12 +16,12 @@ export const fallback = {
   ],
   caseStudies: [
     {
-      clientName: 'SKT SOFTWARE LAND',
+      clientName: 'SKTix',
       clientCategory: 'IT SERVICES',
       statusBadge: '16-20 JUL 2026',
       headline: '"Get more messages" campaign — 4-day test',
       description:
-        'Set up and optimized the SKT Software Land page from scratch, then built the ad creative and ran a small-budget Messenger campaign to validate it before scaling spend.',
+        'Set up and optimized the SKTix page from scratch, then built the ad creative and ran a small-budget Messenger campaign to validate it before scaling spend.',
       metrics: [
         { label: 'BUDGET', value: '$3.90 / $1/day' },
         { label: 'VIEWS', value: '22,273' },
@@ -45,7 +45,7 @@ export const fallback = {
     },
   ],
   managedPages: [
-    { pageName: 'SKT Software Land', pageUrl: 'facebook.com/sktsoftwareland80' },
+    { pageName: 'SKTix', pageUrl: 'facebook.com/sktsoftwareland80' },
     { pageName: 'Brand Builder Pro', pageUrl: 'facebook.com/tauqeer19' },
   ],
   capabilities: [
